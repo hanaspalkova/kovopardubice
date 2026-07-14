@@ -243,6 +243,10 @@ section {
     display: none;
 }
 
+.nav-wrapper:has(.main-nav.active) {
+    display: block;
+}
+
 @media (min-width: 992px) {
     .nav-wrapper {
         display: flex;
