@@ -64,10 +64,15 @@
             color: var(--color-text);
             line-height: 1.7;
         }
+        .legal-page .table-scroll {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            -webkit-overflow-scrolling: touch;
+        }
         .legal-page table {
             width: 100%;
+            min-width: 500px;
             border-collapse: collapse;
-            margin: 1.5rem 0;
             font-size: 0.9rem;
         }
         .legal-page th {
@@ -140,13 +145,17 @@
 
             <div class="nav-wrapper">
             <nav class="main-nav" id="main-nav">
-                <a href="/" class="nav-link">Úvod</a>
-                <a href="/sluzby" class="nav-link">Služby</a>
-                <a href="/realizace" class="nav-link">Realizace</a>
-                <a href="/o-mne" class="nav-link">O mně</a>
-                <a href="/caste-dotazy" class="nav-link">FAQ</a>
-                <a href="/kontakt" class="nav-link nav-cta">Kontakt</a>
+                <ul class="nav-list">
+                    <li><a href="/">DOMŮ</a></li>
+                    <li><a href="/sluzby">SLUŽBY A PRODUKTY</a></li>
+                    <li><a href="/realizace">REALIZACE</a></li>
+                    <li><a href="/o-mne">O MNĚ</a></li>
+                    <li><a href="/caste-dotazy">ČASTÉ DOTAZY</a></li>
+                </ul>
             </nav>
+
+            <a href="/kontakt" class="btn btn-primary header-btn">KONTAKT</a>
+            </div>
         </div>
     </header>
 
@@ -162,6 +171,7 @@
 
             <h2>Jaké cookies používáme</h2>
 
+            <div class="table-scroll">
             <table>
                 <thead>
                     <tr>
@@ -192,6 +202,7 @@
                     </tr>
                 </tbody>
             </table>
+            </div>
 
             <h2>Cookies třetích stran</h2>
             <p>Na stránce Kontakt je vložena mapa Google Maps. Tato mapa je provozována společností <strong>Google LLC</strong> a při jejím načtení může docházet k ukládání cookies ze strany Googlu. Tyto cookies podléhají <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">zásadám ochrany soukromí Google</a>. Mapa se načte pouze tehdy, pokud s tím vyjádříte souhlas kliknutím na tlačítko „Přijmout vše".</p>
@@ -216,35 +227,41 @@
 
     <!-- Footer -->
     <footer class="footer bg-dark">
-        <div class="container footer-inner">
+        <div class="container">
             <div class="footer-grid">
-                <div class="footer-col">
-                    <a href="/" class="logo-link footer-logo">
+                <div class="footer-brand">
+                    <a href="/" class="logo-link">
                         <img src="logo_K.png" alt="Kovopardubice logo" class="logo-img"><span class="logo-text">Kovo<span class="logo-highlight">pardubice</span></span>
                     </a>
-                    <p class="footer-tagline">Kovovýroba a zámečnictví<br>Pardubice a okolí</p>
+                    <p class="mt-s text-light">Spolehlivá práce s kovem.<br>Od prvního řezu po finální montáž.</p>
+                    <p class="mt-m text-smaller" style="color: var(--color-muted-light); line-height: 1.6;">IČO: 73667846 | Sídlo: 533&nbsp;41, Vyšehněvice&nbsp;85<br>Fyzická osoba zapsaná v Živnostenském rejstříku, Pardubice</p>
                 </div>
-                <div class="footer-col">
+
+                <div class="footer-contact">
                     <h3 class="footer-title">KONTAKT</h3>
                     <ul class="footer-list">
-                        <li><a href="tel:+420773185886"><i class="fa-solid fa-phone"></i> +420 773 185 886</a></li>
-                        <li><a href="mailto:info@kovopardubice.cz"><i class="fa-solid fa-envelope"></i> info@kovopardubice.cz</a></li>
+                        <li><i class="fa-solid fa-phone text-orange"></i>&nbsp; <a href="tel:+420773185886">+420&nbsp;773&nbsp;185&nbsp;886</a></li>
+                        <li><i class="fa-solid fa-envelope text-orange"></i>&nbsp; <a href="mailto:info@kovopardubice.cz">info@kovopardubice.cz</a></li>
+                        <li><a href="https://maps.google.com/?q=50.058780,15.729581" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center;"><i class="fa-solid fa-location-dot text-orange"></i>&nbsp; <span>Kovovýroba Jiří Vyskočil<br>Pardubice Semtín</span></a></li>
+
                     </ul>
                 </div>
-                <div class="footer-col">
+
+                <div class="footer-nav">
                     <h3 class="footer-title">NAVIGACE</h3>
                     <ul class="footer-list">
-                        <li><a href="/">Úvod</a></li>
-                        <li><a href="/sluzby">Služby</a></li>
+                        <li><a href="/">Domů</a></li>
+                        <li><a href="/sluzby">Služby a produkty</a></li>
                         <li><a href="/realizace">Realizace</a></li>
                         <li><a href="/o-mne">O mně</a></li>
-                        <li><a href="/kontakt">Kontakt</a></li>
+                        <li><a href="/caste-dotazy">Časté dotazy</a></li>
                         <li><a href="/zasady-cookies">Zásady cookies</a></li>
                     </ul>
                 </div>
             </div>
+
             <div class="footer-bottom">
-                <p>&copy; 2025 Jiří Vyskočil – Kovovýroba</p>
+                <p>&copy; 2026 Kovovýroba Jiří Vyskočil. Všechna práva vyhrazena.</p>
                 <p>Web vytvořila <a href="https://www.linkedin.com/in/hanaspalkova" target="_blank" rel="noopener noreferrer">Hana Špálková</a></p>
             </div>
         </div>
