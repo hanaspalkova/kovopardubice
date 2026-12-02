@@ -461,6 +461,13 @@ body.menu-open .logo-link {
     background-position: center;
 }
 
+/* Menší verze fotky pro mobily – rychlejší načtení */
+@media (max-width: 768px) {
+    .hero-bg {
+        background-image: url('../Images/foto-hero-mobile.webp');
+    }
+}
+
 /* Sparkle canvas */
 .hero-sparks {
     position: absolute;
